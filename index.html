@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closures Patterns | Марчук Б.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div>
+                <h1>Система лічильників (Замикання)</h1>
+                <p class="subtitle">Практична 9.1 | Студент: Марчук Богдан</p>
+            </div>
+            <button id="runTestsBtn" class="btn-outline">🧪 Запустити Unit-Тести</button>
+        </header>
+
+        <div id="testPanel" class="test-panel hidden"></div>
+
+        <main class="counters-layout">
+            <section class="counter-box">
+                <div class="box-header">Базовий лічильник</div>
+                <div class="box-value" id="valBasic">0</div>
+                <div class="box-actions">
+                    <button id="btnBasicSub" class="btn-action">-</button>
+                    <button id="btnBasicAdd" class="btn-action">+</button>
+                </div>
+            </section>
+
+            <section class="counter-box">
+                <div class="box-header">З лімітом (0-5)</div>
+                <div class="box-value" id="valLimit">0</div>
+                <div class="box-actions">
+                    <button id="btnLimitSub" class="btn-action">-</button>
+                    <button id="btnLimitAdd" class="btn-action">+</button>
+                </div>
+                <div class="alert-text" id="errLimit"></div>
+            </section>
+
+            <section class="counter-box">
+                <div class="box-header">З кроком (x5)</div>
+                <div class="box-value" id="valStep">0</div>
+                <div class="box-actions">
+                    <button id="btnStepSub" class="btn-action">-5</button>
+                    <button id="btnStepAdd" class="btn-action">+5</button>
+                </div>
+            </section>
+
+            <section class="counter-box">
+                <div class="box-header">З історією дій</div>
+                <div class="box-value" id="valNamed">0</div>
+                <div class="box-actions">
+                    <button id="btnNamedSub" class="btn-action">Зменшити</button>
+                    <button id="btnNamedAdd" class="btn-action">Збільшити</button>
+                </div>
+                <div class="history-log" id="logNamed"></div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

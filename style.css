@@ -1,0 +1,29 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+body { background-color: #f8fafc; color: #334155; margin: 0; padding: 2rem; display: flex; justify-content: center; }
+.app-container { max-width: 1100px; width: 100%; }
+
+.app-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e2e8f0; padding-bottom: 1.5rem; margin-bottom: 2rem; }
+h1 { margin: 0; color: #0f172a; font-size: 1.8rem; }
+.subtitle { margin: 5px 0 0 0; color: #64748b; font-weight: 500; }
+
+.btn-outline { background: white; border: 2px solid #3b82f6; color: #3b82f6; padding: 10px 20px; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.2s; }
+.btn-outline:hover { background: #3b82f6; color: white; }
+
+.counters-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.counter-box { background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -2px rgba(0,0,0,0.05); text-align: center; border: 1px solid #f1f5f9; }
+.box-header { font-size: 1rem; font-weight: 600; color: #475569; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 1rem; }
+
+.box-value { font-size: 3rem; font-weight: 800; color: #0ea5e9; margin: 1.5rem 0; font-variant-numeric: tabular-nums; }
+.box-actions { display: flex; justify-content: center; gap: 10px; }
+
+.btn-action { background: #f1f5f9; border: none; color: #334155; font-size: 1.2rem; font-weight: bold; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; transition: 0.2s; display: flex; align-items: center; justify-content: center; }
+.btn-action:hover { background: #cbd5e1; }
+.btn-action:active { transform: scale(0.9); background: #0ea5e9; color: white; }
+
+.alert-text { color: #ef4444; font-size: 0.85rem; font-weight: bold; margin-top: 15px; min-height: 20px; }
+.history-log { margin-top: 15px; background: #f8fafc; border: 1px solid #e2e8f0; padding: 10px; border-radius: 6px; font-size: 0.8rem; height: 100px; overflow-y: auto; text-align: left; color: #64748b; }
+
+.test-panel { background: #ecfdf5; border: 1px solid #10b981; padding: 1rem; border-radius: 8px; margin-bottom: 2rem; }
+.hidden { display: none; }
+.test-pass { color: #059669; font-weight: 600; margin-bottom: 5px; }
+.test-fail { color: #dc2626; font-weight: 600; margin-bottom: 5px; }
